@@ -6,7 +6,7 @@
 - [Сайт исследования — редакция 10.12.2026](https://kazan-tourism-framework-vkr.resilientsky4.chatgpt.site/zones/)
 - [Страница материалов](https://vlada494.github.io/vkr-tourism-kazan/)
 - [Атлас 23 печатных иллюстраций](docs/atlas.pdf)
-- [Отчёт — 49 страниц с приложениями](docs/report.pdf)
+- [Отчёт — 48 страниц с приложениями](docs/report.pdf)
 - [Отчёт Word](docs/report.docx)
 - [Карты отчёта и алгоритм](docs/print-maps/manifest.json)
 - [Проверки и ограничения кода](validation/README.md)
