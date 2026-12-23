@@ -1,0 +1,8 @@
+{
+  "boundary": "../data/examples/kazan_boundary.geojson",
+  "output": "../runs/kazan_500",
+  "city_id": "kazan",
+  "city_name": "Казань",
+  "cell_size_m": 500,
+  "format": "both"
+}

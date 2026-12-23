@@ -1,0 +1,2179 @@
+[
+  {
+    "file": "reference/original_code/100_l24_quick.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/101_l24_revision_doc.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/102_qa_inspect.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/103_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/104_layouts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/105_prepare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/106_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/107_spatial.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/108_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/109_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/10_external_to_csv.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/110_layouts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/111_prepare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/112_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/113_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/114_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/115_check_archive_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/116_check_qgis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/117_detail.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/118_extra.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/119_p1_atlas_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/11_maps_m.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/120_p1_doc.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/121_p1_evidence.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/122_p1_package.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/123_p1_qgis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/124_p1_reopen.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/125_reference_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/126_check_docs.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/127_check_targeted.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/128_edit_nir.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/129_inspect_evidence.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/12_maps_t4.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/130_inspect_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/131_layout_check.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/132_source_media.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/133_spot_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/134_verify_facts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/135_verify_final.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/136_find_pairs.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/137_geo.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/138_inputs.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/139_inspect_data.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/13_map_account.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/140_inspect_duplicates.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/141_inspect_focus.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/142_inspect_geo.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/143_inspect_layers.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/144_inspect_more.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/145_inspect_residents.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/146_model.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/147_package.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/148_publish_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/149_recalculate.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/14_package.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/150_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/151_residents.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/152_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/153_inventory.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/154_package_check.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/155_probe.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/157_rebuild_tourism.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/158_format_three_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/159_iRecommend_А3_исправлен_отступ.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/15_print_qa.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/167_run_demo.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/168_boundary.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/169_cli.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/16_series_layout.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/170_errors.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/171_export.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/172_grid.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/173___init__.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/174___main__.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/175_conftest.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/176_test_boundary.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/177_test_export_cli.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/178_test_grid.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/179_count_official_routes_qgis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/17_spatial_m.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/180_count_unique_official_objects_qgis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/181_check_k1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/182_k1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/183_maps_k1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/184_report_k1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/185_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/186_check.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/187_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/188_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/189_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/18_t2_corrections.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/190_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/191_check.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/192_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/193_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/195_build_and_boundary.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/196_connect_and_real_paths.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/197_and_walk15_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/198_outline_and_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/199_restyle_and_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/19_themes.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/200_verify_and_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/201_build_hex_boundary.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/202_connect_hex_real_paths.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/203_verify_hex_paths.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/204_outline_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/205_restyle_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/206_verify_walk15.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/207_walk15_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/208_export_interactive_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/209_finalize_interactive_data.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/20_verify_v2.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/210_verify_interactive_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/211_finalize_map_revision.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/212_final_tourism_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/213_recolor_official_offer.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/214_rename_map_legend.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/215_revise_final_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/216_verify_final_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/217_code_tourist_experience.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/218_export_experience_gpkg.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/219_extract_experience_candidates.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/220_finalize_experience_coding.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/221_package_experience_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/222_verify_experience_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/223_audit_all_mentions.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/224_package_mentions_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/225_add_transport_legend.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/226_build_transport.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/227_fetch_pbf.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/228_verify_transport.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/229_assemble_complete_map_data.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/230_complete_map_final_note.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/231_complete_real_paths.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/232_document_complete_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/233_rebuild_complete_base.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/234_render_complete_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/235_verify_complete_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/236_assemble_qualified_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/237_document_qualified_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/238_localize_segments.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/239_qualified_real_paths.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/23_layouts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/240_rebuild_qualified_base.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/241_render_qualified_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/242_verify_qualified_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/243_zone_kingisepp.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/244_Казанские_правила_исходная_реализация.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/245_build_materials.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/246_enrich_program_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/247_experiment_network.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/248_final_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/249_final_figures.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/24_prepare_l23.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/250_geometry_compare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/251_make_html.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/252_panels.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/253_publish_data.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/254_qgis_export.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/255_real_example.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/256_refine_public.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/257_refine_restrictions.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/258_reports.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/259_build_media_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/25_qgis_l23.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/260_kingisepp_compare_kazan_rules.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/261_предыдущий_assemble.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/262_предыдущий_export.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/263_предыдущий_final_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/264_предыдущий_final_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/265_предыдущий_overview_sheets.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/266_предыдущий_pastel_revision.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/267_предыдущий_presentation.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/268_предыдущий_qgis_project.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/269_предыдущий_recover_records.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/26_report_l23.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/270_предыдущий_refine_diagnosis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/271_предыдущий_refine_kingisepp.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/272_предыдущий_refine_local.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/273_предыдущий_refine_tasks.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/274_предыдущий_render_print.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/275_предыдущий_validate_package.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/276_original_build_v4.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/277_original_connectivity.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/278_original_diagnose_framework.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/279_original_rezone_residents.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/27_spatial.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/280_cell_cases.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/281_probe.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/284_build_boundary.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/285_fetch_basemap.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/286_restyle_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/287_render_comparison.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/288_make_diagnostic_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/289_build_hex_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/28_spatial_l23.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/290_final_four_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/291_prepare_basemap.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/292_complete_diagnostics.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/293_report_diagnostics.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/294_validate_diagnostics.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/295_reclassify_v5.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/296_Завершение_и_проверка.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/297_Публикация.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/298_check_v5_book.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/299_finish_v5.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/29_verify_l23.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/300_publish_v5.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/301_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/302_interviews.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/303_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/304_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/305_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/306_survey.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/307_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/308_prepare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/309_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/30_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/310_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/311_framework_compute.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/312_framework_context.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/313_framework_layouts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/314_framework_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/315_framework_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/316_revised_compute.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/317_t1_layout.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/318_t2_analysis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/319_t2_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/31_decisions.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/320_t2_extract.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/321_t2_layout.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/322_t2_queue.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/323_Воспроизвести_карту.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/324_Воспроизвести_сетевой_расчёт.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/325_Скрипт_построения.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/326_assemble.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/327_build.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/328_finalize.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/329_print_map.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/32_geometry.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/330_Скрипт_analyze.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/331_Скрипт_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/33_interview_qa.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/34_report_qa.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/35_verify_qa.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/36_compare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/37_compare_outputs.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/38_maps.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/39_report.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/41_audit_qgis.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/42_build_research_base.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/43_assemble_local_field_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/44_build_local_field_qgis_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/45_code_local_connections_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/46_code_local_evidence_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/47_extract_local_field_sources_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/48_geocode_local_places_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/49_prepare_local_coding_corpus_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/50_prepare_local_places_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/51_reopen_local_field_qgis_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/52_verify_local_field_20261027.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/53_build_corpus.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/54_collect_kazan_reviews.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/55_find_duplicates.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/56_prepare_candidates.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/57_collect_reviews_browser.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/5_audit_v2.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/60_verify_corpus.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/61_3 ур.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/62_Untitled-0.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/63_Untitled-1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/64_итог.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/65_итог1.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/66_ком и оф.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/67_линч.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/68_локальное восприятие.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/69_маршруты горожан.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/6_charts.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/70_отзывы туристов.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/71_сезонность.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/72_analyze.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/73_prepare.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/74_verify.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/75_check_records.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/76_explore.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/77_explore_d.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/78_inspect_interviews.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/79_source_audit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/7_common.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/80_validate_research.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/81_inspect_detail.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/82_inspect_sources.py",
+    "syntax": "ok",
+    "absolute_windows_paths": true,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/83_l21_kaban.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/84_l21_scan.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/85_l22_bbgeom.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/86_l22_check_geometry.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/87_l22_freeze_geometry.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/88_l22_inspect.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/89_l22_rename_l3.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/8_content_m.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/90_l22_verify_caption_edit.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": true,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/91_l23_inspect.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/92_l23_open_dump.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/93_l23_osm_snapshot.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/94_l23_quality_dump.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/95_l24_compile.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/96_l24_doc.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/97_l24_finalize_xlsx.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/98_l24_inspect.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/99_l24_limits.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  },
+  {
+    "file": "reference/original_code/9_context_v2.py",
+    "syntax": "ok",
+    "absolute_windows_paths": false,
+    "qgis_dependency": false,
+    "execution": "not executed; historical environment or private inputs may be required"
+  }
+]

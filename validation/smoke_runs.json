@@ -1,0 +1,78 @@
+{
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "runs": [
+    {
+      "command": [
+        "-m",
+        "tourism_framework",
+        "grid",
+        "--config",
+        "examples/kazan.json"
+      ],
+      "returncode": 0,
+      "seconds": 1.85
+    },
+    {
+      "command": [
+        "-m",
+        "tourism_framework",
+        "grid",
+        "--config",
+        "examples/kingisepp.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.57
+    },
+    {
+      "command": [
+        "scripts/rebuild_summary.py",
+        "--out",
+        "C:\\Users\\Vlada\\Documents\\Codex\\2026-12-22\\new-chat-2\\outputs\\vkr-tourism-kazan\\validation\\recomputed_summary.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.38
+    },
+    {
+      "command": [
+        "scripts/render_map.py",
+        "--layers",
+        "all",
+        "--width",
+        "900"
+      ],
+      "returncode": 0,
+      "seconds": 3.16
+    },
+    {
+      "command": [
+        "scripts/render_map.py",
+        "--place",
+        "Чёрное озеро",
+        "--layers",
+        "boundary,local,conflict"
+      ],
+      "returncode": 0,
+      "seconds": 0.95
+    },
+    {
+      "command": [
+        "scripts/render_map.py",
+        "--city",
+        "Кингисепп",
+        "--layers",
+        "all"
+      ],
+      "returncode": 0,
+      "seconds": 0.32
+    }
+  ],
+  "libraries": {
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "fiona": "1.10.1",
+    "pytest": "9.2.0",
+    "Pillow": "13.0.0",
+    "reportlab": "4.4.10"
+  }
+}

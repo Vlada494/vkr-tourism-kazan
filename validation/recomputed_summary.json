@@ -1,0 +1,87 @@
+{
+  "scope": "Сводки сохранённых признаков; первичная смысловая разметка не пересоздаётся",
+  "kazan": {
+    "cells": 925,
+    "inside": 352,
+    "outside": 573,
+    "versions": {
+      "20261210": {
+        "all": {
+          "influence": 325,
+          "potential": 174,
+          "local": 240,
+          "conflict": 100,
+          "restriction": 15,
+          "any": 550,
+          "none": 375
+        },
+        "inside": {
+          "influence": 294,
+          "potential": 63,
+          "local": 183,
+          "conflict": 74,
+          "restriction": 1,
+          "any": 352,
+          "none": 0
+        },
+        "outside": {
+          "influence": 31,
+          "potential": 111,
+          "local": 57,
+          "conflict": 26,
+          "restriction": 14,
+          "any": 198,
+          "none": 375
+        }
+      },
+      "20261211": {
+        "all": {
+          "influence": 325,
+          "potential": 174,
+          "local": 240,
+          "conflict": 56,
+          "restriction": 15,
+          "any": 550,
+          "none": 375
+        },
+        "inside": {
+          "influence": 294,
+          "potential": 63,
+          "local": 183,
+          "conflict": 30,
+          "restriction": 1,
+          "any": 352,
+          "none": 0
+        },
+        "outside": {
+          "influence": 31,
+          "potential": 111,
+          "local": 57,
+          "conflict": 26,
+          "restriction": 14,
+          "any": 198,
+          "none": 375
+        }
+      }
+    },
+    "tourism_local_overlap": {
+      "all": 196,
+      "inside": 180,
+      "outside": 16
+    },
+    "frame_area_m2": 19052589.44635479,
+    "frame_components": 19,
+    "boundary_symmetric_difference_m2": 0.0
+  },
+  "kingisepp": {
+    "cells": 26,
+    "zones": {
+      "T": 18,
+      "P": 8,
+      "M": 20,
+      "K": 0,
+      "O": 17
+    },
+    "tourism_local_overlap": 16
+  }
+}

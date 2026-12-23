@@ -1,0 +1,4 @@
+import pathlib,json,shutil
+R=pathlib.Path.cwd();O=R/'outputs/Карта_задач_развития_каркаса_2026-12-11';v=pathlib.Path(r'C:\Users\Vlada\Documents\Codex\2026-12-08\new-chat\outputs\Казань_зоны_после_проверки/vendor');s=(R/'work/development_tasks/map.html').read_text(encoding='utf-8')
+for k,p in [('__LEAFLET_CSS__',v/'leaflet.css'),('__LEAFLET_JS__',v/'leaflet.js'),('__PAYLOAD__',R/'work/development_tasks/payload.json')]:s=s.replace(k,p.read_text(encoding='utf-8').replace('<','\\u003c')if k=='__PAYLOAD__'else p.read_text(encoding='utf-8'))
+(O/'Карта_задач_развития.html').write_text(s,encoding='utf-8');shutil.copy2(R/'outputs/Сравнительный_анализ_каркаса_2026-12-10/Сравнительный_анализ_и_действия.pdf',O/'Основание_сравнительный_анализ.pdf');print('HTML_MB',round((O/'Карта_задач_развития.html').stat().st_size/1e6,2))

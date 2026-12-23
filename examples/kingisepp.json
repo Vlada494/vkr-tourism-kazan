@@ -1,0 +1,8 @@
+{
+  "boundary": "../data/examples/kingisepp_boundary.geojson",
+  "output": "../runs/kingisepp_500",
+  "city_id": "kingisepp",
+  "city_name": "Кингисепп",
+  "cell_size_m": 500,
+  "format": "both"
+}

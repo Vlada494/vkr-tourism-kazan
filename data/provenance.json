@@ -1,0 +1,18 @@
+[
+  {
+    "city": "kazan",
+    "input_filename": "kazan_boundary.geojson",
+    "input_sha256": "e3a5b645bbd2b2eef4657f9f7fbcb61cf3b7d7169c13bedb9c21334673e16c8a",
+    "example_sha256": "3f0b6d4971d83ee9dc34c49c68e0ea2985e6946ba4d3eccedbebffe1bc5d0f88",
+    "feature_count": 1,
+    "coordinates_unchanged": true
+  },
+  {
+    "city": "kingisepp",
+    "input_filename": "boundary.geojson",
+    "input_sha256": "bd96a255f739e516136f41837792622d13c4a74b140ce80d5685d998f32ee49d",
+    "example_sha256": "43d8c31656f36c28e1826722ba9a02a6076be43c86ff3611e20e90f9094b0d17",
+    "feature_count": 1,
+    "coordinates_unchanged": true
+  }
+]
