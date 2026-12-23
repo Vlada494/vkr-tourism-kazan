@@ -1,4 +1,5 @@
 import json
+import os
 import subprocess
 import sys
 
@@ -124,6 +125,7 @@ def test_console_entrypoint_help():
         [sys.executable, "-m", "tourism_framework", "grid", "--help"],
         capture_output=True,
         text=True,
+        env={**os.environ, "PYTHONIOENCODING": "ascii"},
     )
     assert run.returncode == 0
     assert "--boundary" in run.stdout

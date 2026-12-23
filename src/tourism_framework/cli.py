@@ -40,6 +40,11 @@ DEFAULTS = {
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Redirected streams on English Windows may use an ANSI code page.
+    # Preserve that encoding while keeping Russian help/errors printable.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
     parser = argparse.ArgumentParser(description="Пространственные модули туристского каркаса")
     parser.add_argument("--version", action="version", version="%(prog)s 0.1.0")
     commands = parser.add_subparsers(dest="command", required=True)
