@@ -1,0 +1,31 @@
+{
+  "scope": "Existing framework only; no external territory ranking",
+  "source_cells": 26,
+  "groups": {
+    "P_L_O": [
+      9,
+      10,
+      16,
+      19
+    ],
+    "P_O_without_L": [
+      20,
+      23,
+      24
+    ],
+    "P_without_O": [
+      25
+    ]
+  },
+  "counts": {
+    "P_L_O": 4,
+    "P_O_without_L": 3,
+    "P_without_O": 1
+  },
+  "local_code": "M in stored data corresponds to Л in the report",
+  "limitations": [
+    "O concerns a dated seasonal action; current applicability is unknown",
+    "No measured pedestrian flows, new routes, or project effects",
+    "Repeated local-place respondents must not be summed across cells"
+  ]
+}

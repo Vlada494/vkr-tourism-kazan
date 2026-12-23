@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165mm" height="156mm" viewBox="0 0 165 156">
+<rect width="165" height="156" fill="white"/>
+<rect x="1" y="1" width="163" height="16" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="82.5" y="6.095540364583333" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">1. Подготовка данных</text>
+<text x="82.5" y="14.095540364583332" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Источники, места и географическая привязка</text>
+<polyline points="82.5,17 82.5,22" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="82.5,22 83.25,20.35 81.75,20.35" fill="#465353"/>
+<rect x="1" y="22" width="163" height="29" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="82.5" y="27.095540364583332" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">2. Комплексный пространственный анализ</text>
+<text x="82.5" y="39.18254036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Туристское использование и опыт туристов;</text>
+<text x="82.5" y="44.00854036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">пространственные практики горожан; городская среда</text>
+<polyline points="82.5,51 82.5,56" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="82.5,56 83.25,54.35 81.75,54.35" fill="#465353"/>
+<rect x="1" y="56" width="163" height="34" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="82.5" y="61.09554036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">3. Пространственная диагностика</text>
+<text x="82.5" y="73.26954036458334" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Пять пересекающихся зон → сочетания признаков →</text>
+<text x="82.5" y="78.09554036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">типы ситуаций и направления действий</text>
+<text x="82.5" y="82.92154036458334" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Проверка по конкретным местам</text>
+<polyline points="82.5,90 82.5,94 41,94 41,99" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="41,99 41.75,97.35 40.25,97.35" fill="#465353"/>
+<polyline points="82.5,94 124,94 124,99" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="124,99 124.75,97.35 123.25,97.35" fill="#465353"/>
+<rect x="1" y="99" width="80" height="27" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="41.0" y="104.09554036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">4А. Выбор территорий</text>
+<text x="41.0" y="115.18254036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Участки и направления</text>
+<text x="41.0" y="120.00854036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">дальнейшей проработки</text>
+<rect x="84" y="99" width="80" height="27" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="124.0" y="104.09554036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">4Б. Анализ решения</text>
+<text x="124.0" y="115.18254036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Затронутые практики</text>
+<text x="124.0" y="120.00854036458333" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">и условия реализации</text>
+<polyline points="41,126 41,134" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="41,134 41.75,132.35 40.25,132.35" fill="#465353"/>
+<polyline points="124,126 124,134" fill="none" stroke="#465353" stroke-width="0.25"/>
+<polygon points="124,134 124.75,132.35 123.25,132.35" fill="#465353"/>
+<rect x="1" y="134" width="163" height="21" fill="#f7f8f8" stroke="#5f6969" stroke-width="0.2"/>
+<text x="82.5" y="139.09554036458334" font-family="Arial" font-size="4.2333333333333325" font-weight="700" fill="black" text-anchor="middle">5. Рекомендации</text>
+<text x="82.5" y="149.59554036458334" font-family="Arial" font-size="4.2333333333333325" font-weight="400" fill="black" text-anchor="middle">Что сохранить, изменить и дополнительно проверить</text>
+</svg>
