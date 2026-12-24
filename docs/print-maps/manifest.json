@@ -1,16 +1,18 @@
 [
   {
     "figure": "1.1",
+    "panel": 1,
     "file": "print-maps/figure_1_1.png",
     "pixels": [
-      2923,
-      3029
+      2339,
+      2056
     ],
-    "sha256": "6ede4d8be235de2a577c70ec857360d527cf6fe980575829f57b78c8adc76357",
-    "caption": "Рисунок 1.1 – Алгоритм пространственной диагностики и применения её результатов"
+    "sha256": "9495d18b46ac696d389d6c4fcfa4dad1a1796455d4d1952f04e1f576f34b2843",
+    "caption": "Рисунок 1.1 – Алгоритм метода пространственной диагностики туристского каркаса Казани с учётом пространственных практик горожан. Краткая схема"
   },
   {
     "figure": "2.1",
+    "panel": 1,
     "file": "print-maps/figure_2_1.png",
     "pixels": [
       2923,
@@ -21,6 +23,7 @@
   },
   {
     "figure": "2.2",
+    "panel": 1,
     "file": "print-maps/figure_2_2.png",
     "pixels": [
       2923,
@@ -31,6 +34,7 @@
   },
   {
     "figure": "2.3",
+    "panel": 1,
     "file": "print-maps/figure_2_3.png",
     "pixels": [
       2923,
@@ -41,6 +45,7 @@
   },
   {
     "figure": "2.4",
+    "panel": 1,
     "file": "print-maps/figure_2_4.png",
     "pixels": [
       2923,
@@ -51,6 +56,7 @@
   },
   {
     "figure": "2.5",
+    "panel": 1,
     "file": "print-maps/figure_2_5.png",
     "pixels": [
       2923,
@@ -61,6 +67,7 @@
   },
   {
     "figure": "2.6",
+    "panel": 1,
     "file": "print-maps/figure_2_6.png",
     "pixels": [
       2923,
@@ -71,6 +78,7 @@
   },
   {
     "figure": "2.7",
+    "panel": 1,
     "file": "print-maps/figure_2_7.png",
     "pixels": [
       2923,
@@ -81,77 +89,107 @@
   },
   {
     "figure": "2.8",
+    "panel": 1,
     "file": "print-maps/figure_2_8.png",
     "pixels": [
       2923,
-      2568
+      3631
     ],
-    "sha256": "140c0554c7a7849200936835e6f88d1c711577f22d24f18278e6ba19c33db50e",
-    "caption": "Рисунок 2.8 – Положение решений концепции благоустройства Профсоюзной относительно диагностических ячеек. Географическая привязка схематична [14, 15]. Основа: © OpenStreetMap contributors [11]"
+    "sha256": "23ce328a1d62fc70f18a045320dd6c78ba191943641deefe6897c050e81568e5",
+    "caption": "Рисунок 2.8 – Сочетания диагностических признаков и элементы концепции Профсоюзной. Географическая привязка проектных решений схематична [14, 15]. Основа: © OpenStreetMap contributors [11]"
   },
   {
     "figure": "2.9",
+    "panel": 1,
     "file": "print-maps/figure_2_9.png",
     "pixels": [
       2923,
-      2568
+      3401
     ],
-    "sha256": "c97f749c4424ad59cfb60e4b4578fcedf346495bcac9c3b154905439f65ef4ae",
-    "caption": "Рисунок 2.9 – Участок высадки у гостиницы «Ногай» и предлагаемая связь с Баумана [14, 15]. Схема для детального анализа. Основа: © OpenStreetMap contributors [11]"
+    "sha256": "d91822492dda3e2fa9fdefb27f2e84ba00e3d443cee685e34d7ba61be33b36c3",
+    "caption": "Рисунок 2.9 – Участок у «Ногая», связь с Баумана и ячейки с неизвестными условиями доступа к туалету [14, 15]. Основа: © OpenStreetMap contributors [11]"
   },
   {
     "figure": "3.1",
+    "panel": 1,
     "file": "print-maps/figure_3_1.png",
     "pixels": [
-      2924,
-      2357
+      2923,
+      3578
     ],
-    "sha256": "26ea7321476ff7a0cdf088d273e4b2fee847b28d65e0514d9d0407d8f994e7db",
-    "caption": "Рисунок 3.1 – Диагностические признаки 26 ячеек Кингисеппа. Сезонный режим выхода на лёд требует проверки. © OpenStreetMap contributors [11]"
+    "sha256": "1949d028231c9cc41465f1038734a76c6c721305a951411290022ab53b912942",
+    "caption": "Рисунок 3.1 – Сочетания диагностических признаков Кингисеппа внутри и вне туристского каркаса. Сезонные основания требуют проверки актуальности. Основа: © OpenStreetMap contributors [11]"
+  },
+  {
+    "figure": "3.2",
+    "panel": 1,
+    "file": "print-maps/figure_3_2.png",
+    "pixels": [
+      2923,
+      3862
+    ],
+    "sha256": "bdabf195f722df87fa5582c6db27dea968b2ff102744c5dfcb5c34766f4e0381",
+    "caption": "Рисунок 3.2 – Пространственные задачи и кандидаты для дальнейшей проработки в Кингисеппе. На врезке показан охват сетевого расчёта. Основа: © OpenStreetMap contributors [11]"
+  },
+  {
+    "figure": "3.3",
+    "panel": 1,
+    "file": "print-maps/figure_3_3.png",
+    "pixels": [
+      2923,
+      3986
+    ],
+    "sha256": "170f5d719a0aca5c83db7410b8f614f2a2479fb295124d1cd5cffb50b74b7f80",
+    "caption": "Рисунок 3.3 – Ячейки проработки связей мемориальных объектов Рощи Пятисот. Контур ограды не заменяет границу парка. Основа: © OpenStreetMap contributors [11]"
   },
   {
     "figure": "А.1",
-    "file": "print-maps/figure_A_1.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_1.png",
     "pixels": [
       2923,
       1559
     ],
-    "sha256": "c76c8bba6e795beb781a7eed81cb3c40138b7dbab2175a31e6a93c006233216d",
+    "sha256": "dfdde181deed85f7d990e49066b02f973cb2ccc50ff69a26ad3d3c9f794c0ebf",
     "caption": "Рисунок А.1 – Места повседневного использования. [11]"
   },
   {
     "figure": "А.2",
-    "file": "print-maps/figure_A_2.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_2.png",
     "pixels": [
       2923,
       1665
     ],
-    "sha256": "ed5f5efe0617ba2dfef18f1da3cb3d3ddef4f1af33b0925913e9508f3ec8af72",
+    "sha256": "5f42cb5fdde49067905c556105977dbc9915dc972945668939ddabc4a020debf",
     "caption": "Рисунок А.2 – Места, рекомендуемые гостям города. [11]"
   },
   {
     "figure": "А.3",
-    "file": "print-maps/figure_A_3.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_3.png",
     "pixels": [
       2923,
       1452
     ],
-    "sha256": "5d6a59fdca1dac39b07296fd0039960cd7f9393f71e13ec7086f3c539cb94efd",
+    "sha256": "1b68eaeb3f33703c20e59b5432076bf07e014a8bfd482e771198028702f5932f",
     "caption": "Рисунок А.3 – Восприятие мест скопления туристов. [11]"
   },
   {
     "figure": "А.4",
-    "file": "print-maps/figure_A_4.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_4.png",
     "pixels": [
       2923,
       1541
     ],
-    "sha256": "cc97797a3888a0323cfff4b0709d960487adc52476c16bc45be0df9ed31fcdd0",
+    "sha256": "f930aa5346719daa0ef7acca478c8e01703ed7f49560da24f761c02b4b8df24e",
     "caption": "Рисунок А.4 – Локальные неудобства и избегание мест. [11]"
   },
   {
     "figure": "А.5",
-    "file": "print-maps/figure_A_5.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_5.png",
     "pixels": [
       2923,
       1984
@@ -161,7 +199,8 @@
   },
   {
     "figure": "А.6",
-    "file": "print-maps/figure_A_6.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_6.png",
     "pixels": [
       2923,
       2072
@@ -171,7 +210,8 @@
   },
   {
     "figure": "А.7",
-    "file": "print-maps/figure_A_7.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_7.png",
     "pixels": [
       2923,
       1505
@@ -181,7 +221,8 @@
   },
   {
     "figure": "А.8",
-    "file": "print-maps/figure_A_8.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_8.png",
     "pixels": [
       2923,
       2480
@@ -191,7 +232,8 @@
   },
   {
     "figure": "А.9",
-    "file": "print-maps/figure_A_9.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_9.png",
     "pixels": [
       2923,
       2232
@@ -201,7 +243,8 @@
   },
   {
     "figure": "А.10",
-    "file": "print-maps/figure_A_10.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_10.png",
     "pixels": [
       2923,
       1984
@@ -211,7 +254,8 @@
   },
   {
     "figure": "А.11",
-    "file": "print-maps/figure_A_11.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_11.png",
     "pixels": [
       2923,
       2444
@@ -221,12 +265,57 @@
   },
   {
     "figure": "А.12",
-    "file": "print-maps/figure_A_12.png",
+    "panel": 1,
+    "file": "print-maps/figure_А_12.png",
     "pixels": [
       2923,
       2444
     ],
     "sha256": "bb12e542877e3a6f522d0fa18f9c51298b16b54285a8f732fb37ad08bf93f4f0",
     "caption": "Рисунок А.12 – Культурные ресурсы в границах каркаса Казани и за его пределами [11–13]"
+  },
+  {
+    "figure": "Б.1",
+    "panel": 1,
+    "file": "print-maps/figure_Б_1_1.jpg",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "95fbfb850919286acd1b6b20128bc94c84d265fa4e1c19c4ed7b23a2880d8e97",
+    "caption": "Рисунок Б.1 – Интерфейс автономной карты при переключении критерия затруднений. Граница каркаса и остальные четыре признака сохраняются"
+  },
+  {
+    "figure": "Б.1",
+    "panel": 2,
+    "file": "print-maps/figure_Б_1_2.jpg",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "5898a43025b032f7d1a444654c75cac0f183e558f887059396eeca4e8306f69a",
+    "caption": "Рисунок Б.1 – Интерфейс автономной карты при переключении критерия затруднений. Граница каркаса и остальные четыре признака сохраняются"
+  },
+  {
+    "figure": "Б.2",
+    "panel": 1,
+    "file": "print-maps/figure_Б_2_1.jpg",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "8539545e3b11f4cd7ac02ca7287417e4c869b64960fd23fac1306bac8d9d8ea4",
+    "caption": "Рисунок Б.2 – Выбор ячейки KZN250_C1764_R24737 и увеличенный фрагмент её карточки"
+  },
+  {
+    "figure": "Б.2",
+    "panel": 2,
+    "file": "print-maps/figure_Б_2_2.jpg",
+    "pixels": [
+      380,
+      605
+    ],
+    "sha256": "b924d111ef48c114bc60c49c1006e817448b21a5f948139d5aefdebe6eb86653",
+    "caption": "Рисунок Б.2 – Выбор ячейки KZN250_C1764_R24737 и увеличенный фрагмент её карточки"
   }
 ]

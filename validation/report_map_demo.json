@@ -1,0 +1,35 @@
+{
+  "pages": 55,
+  "figures": 27,
+  "tables": 10,
+  "references": 20,
+  "first_appearance": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "active_hyperlinks": [
+    "https://vlada494.github.io/vkr-tourism-kazan/map.html",
+    "https://kazan-tourism-framework-vkr.resilientsky4.chatgpt.site/zones/",
+    "https://github.com/vlada494/vkr-tourism-kazan"
+  ],
+  "black_text": true,
+  "special_spaces_or_invisible_format_chars": false
+}
